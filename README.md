@@ -5,4 +5,4 @@
 開放世界自走棋 × 生存建造原型。此 repo 只放建置後的遊戲檔案，由 GitHub Pages 發布。
 素材授權見 [CREDITS.md](CREDITS.md)。
 
-建置來源：d0c16c9
+建置來源：60640da
