@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <ellipse cx="80" cy="142" rx="34" ry="8" fill="#05080d" fill-opacity="0.5"/>
+  <!-- Spectral floating anomaly wisp silhouette -->
+  <path d="M48 128 Q56 96 54 68 C54 42 106 42 106 68 Q104 96 112 128 L94 116 L80 132 L66 116 Z" fill="#3b0764" stroke="#0b1118" stroke-width="3"/>
+  <path d="M60 72 C62 50 98 50 100 72 Q96 98 100 116 L80 106 L60 116 Z" fill="#581c87" stroke="#c084fc" stroke-width="1.8"/>
+  <!-- Floating purple Originium-like shards -->
+  <polygon points="34,76 44,58 50,80" fill="#a855f7" stroke="#0b1118" stroke-width="2.2"/>
+  <polygon points="110,80 118,56 128,78" fill="#c084fc" stroke="#0b1118" stroke-width="2.2"/>
+  <!-- Glowing 3-eye anomaly mask -->
+  <polygon points="64,58 96,58 90,82 70,82" fill="#0f0720" stroke="#e879f9" stroke-width="2"/>
+  <circle cx="74" cy="68" r="3.5" fill="#f0abfc"/>
+  <circle cx="86" cy="68" r="3.5" fill="#f0abfc"/>
+  <circle cx="80" cy="76" r="2.8" fill="#e879f9"/>
+</svg>

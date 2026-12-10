@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <ellipse cx="80" cy="142" rx="32" ry="8" fill="#05080d" fill-opacity="0.52"/>
+  <!-- Dynamic forward stride legs -->
+  <path d="M64 114 L52 138 L64 139 L74 116 Z" fill="#1e293b" stroke="#0b1118" stroke-width="2.5"/>
+  <path d="M84 114 L96 138 L108 137 L96 114 Z" fill="#334155" stroke="#0b1118" stroke-width="2.5"/>
+  <!-- Flowing recon cape -->
+  <path d="M62 72 L30 98 L44 116 L72 96 Z" fill="#0f766e" stroke="#0b1118" stroke-width="2.5"/>
+  <!-- Agile torso -->
+  <path d="M62 72 L98 72 L94 116 L66 116 Z" fill="#1e293b" stroke="#0b1118" stroke-width="2.8"/>
+  <path d="M66 76 L94 98 M94 76 L66 98" stroke="#34d399" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Hooded SD head + recon goggles -->
+  <path d="M58 58 C56 30 74 22 94 26 C108 30 112 56 100 68 L62 68 Z" fill="#115e59" stroke="#0b1118" stroke-width="2.8"/>
+  <circle cx="84" cy="49" r="17" fill="#e5d4c5" stroke="#0b1118" stroke-width="2"/>
+  <rect x="78" y="42" width="26" height="11" rx="5" fill="#0f172a" stroke="#0b1118" stroke-width="2"/>
+  <circle cx="87" cy="47.5" r="3.5" fill="#34d399"/>
+  <circle cx="97" cy="47.5" r="3.5" fill="#34d399"/>
+  <!-- Recon thruster drone hovering top-left + handheld scanner carbine -->
+  <polygon points="36,34 52,28 58,38 42,44" fill="#1e293b" stroke="#34d399" stroke-width="2"/>
+  <rect x="92" y="84" width="38" height="10" rx="3" fill="#334155" stroke="#0b1118" stroke-width="2.4"/>
+  <circle cx="130" cy="89" r="3.5" fill="#6ee7b7"/>
+</svg>

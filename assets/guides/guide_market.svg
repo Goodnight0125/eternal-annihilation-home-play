@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg-mkt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#130f1d"/>
+      <stop offset="55%" stop-color="#1e1930"/>
+      <stop offset="100%" stop-color="#0d0b14"/>
+    </linearGradient>
+    <radialGradient id="halo-mkt" cx="0.5" cy="0.38" r="0.56">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.26"/>
+      <stop offset="58%" stop-color="#a855f7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#130f1d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="suit-mkt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#272238"/>
+      <stop offset="60%" stop-color="#181524"/>
+      <stop offset="100%" stop-color="#100e18"/>
+    </linearGradient>
+    <linearGradient id="gold-trim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+    <linearGradient id="skin-mkt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ebd9ca"/>
+      <stop offset="100%" stop-color="#cbb29f"/>
+    </linearGradient>
+    <pattern id="scan-mkt" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#fbbf24" fill-opacity="0.05"/>
+    </pattern>
+  </defs>
+
+  <rect width="256" height="256" fill="url(#bg-mkt)"/>
+  <rect width="256" height="256" fill="url(#halo-mkt)"/>
+
+  <!-- Market ledger grid & ticker ring -->
+  <g stroke="#fbbf24" stroke-opacity="0.2" fill="none" stroke-width="1">
+    <circle cx="128" cy="108" r="80"/>
+    <path d="M24 72 H68 L80 60 M176 60 L188 72 H232"/>
+    <polyline points="22,158 40,148 52,154 72,134" stroke="#a855f7" stroke-opacity="0.45" stroke-width="1.6"/>
+  </g>
+
+  <!-- Tailored logistics broker coat with gold lapels -->
+  <path d="M36 256 L50 180 C58 156 84 146 106 142 L150 142 C172 146 198 156 206 180 L220 256 Z" fill="url(#suit-mkt)" stroke="#4c3f6e" stroke-width="1.5"/>
+  <!-- Sharp gold-edged lapels -->
+  <polygon points="104,142 128,198 92,188 84,158" fill="#1e1b2e" stroke="url(#gold-trim)" stroke-width="1.5"/>
+  <polygon points="152,142 128,198 164,188 172,158" fill="#1e1b2e" stroke="url(#gold-trim)" stroke-width="1.5"/>
+  <!-- Inner vest & glowing nexus tiepin -->
+  <polygon points="110,146 146,146 140,256 116,256" fill="#0f0e17"/>
+  <polygon points="124,156 132,156 134,218 128,228 122,218" fill="#7c3aed"/>
+  <polygon points="128,170 135,178 128,186 121,178" fill="#fbbf24"/>
+
+  <!-- Neck & jawline -->
+  <path d="M116 118 L116 144 Q128 152 140 144 L140 118 Z" fill="#b79d89"/>
+  <path d="M101 84 C101 58 155 58 155 84 L152 114 C150 127 139 136 128 138 C117 136 106 127 104 114 Z" fill="url(#skin-mkt)"/>
+
+  <!-- Sleek dark violet-black hair -->
+  <path d="M96 86 C94 50 116 38 136 40 C156 42 166 60 158 90 L146 68 L112 68 Z" fill="#1f1a2e"/>
+  <path d="M98 70 L114 88 L124 68 L138 90 L152 68 L158 84 C146 52 108 50 98 70 Z" fill="#2e2644"/>
+
+  <!-- Smart half-rim gold-cyan data glasses -->
+  <rect x="106" y="91" width="18" height="10" rx="2" fill="#38bdf8" fill-opacity="0.16" stroke="url(#gold-trim)" stroke-width="1.4"/>
+  <rect x="132" y="91" width="18" height="10" rx="2" fill="#38bdf8" fill-opacity="0.16" stroke="url(#gold-trim)" stroke-width="1.4"/>
+  <line x1="124" y1="95" x2="132" y2="95" stroke="#fbbf24" stroke-width="1.5"/>
+  <!-- Eyes behind lenses -->
+  <circle cx="115" cy="96" r="2.6" fill="#fbbf24"/>
+  <circle cx="141" cy="96" r="2.6" fill="#fbbf24"/>
+  <circle cx="116" cy="95" r="0.9" fill="#ffffff"/>
+  <circle cx="142" cy="95" r="0.9" fill="#ffffff"/>
+  <!-- Confident subtle smirk -->
+  <path d="M122 122 Q129 125 136 120" stroke="#7d5d4e" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+
+  <!-- Ear holo-link -->
+  <rect x="152" y="92" width="7" height="16" rx="3" fill="#1e1b2e" stroke="#fbbf24" stroke-width="1.2"/>
+
+  <!-- Floating market holo-candlestick card -->
+  <g transform="translate(182, 168)">
+    <rect x="0" y="0" width="52" height="58" rx="4" fill="#171326" fill-opacity="0.9" stroke="#fbbf24" stroke-width="1.2"/>
+    <line x1="12" y1="18" x2="12" y2="42" stroke="#34d399" stroke-width="1.5"/>
+    <rect x="9" y="24" width="6" height="12" fill="#34d399"/>
+    <line x1="26" y1="14" x2="26" y2="38" stroke="#fbbf24" stroke-width="1.5"/>
+    <rect x="23" y="18" width="6" height="10" fill="#fbbf24"/>
+    <line x1="40" y1="10" x2="40" y2="34" stroke="#38bdf8" stroke-width="1.5"/>
+    <rect x="37" y="14" width="6" height="12" fill="#38bdf8"/>
+  </g>
+
+  <rect width="256" height="256" fill="url(#scan-mkt)"/>
+  <path d="M10 26 V10 H26 M230 10 H246 V26 M10 230 V246 H26 M230 246 H246 V230" stroke="#fbbf24" stroke-width="2" fill="none" stroke-opacity="0.8"/>
+</svg>

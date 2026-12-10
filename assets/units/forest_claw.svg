@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <ellipse cx="82" cy="142" rx="40" ry="9" fill="#05080d" fill-opacity="0.58"/>
+  <!-- Pouncing predator limbs -->
+  <path d="M46 106 L34 136 L48 136 L60 110 Z" fill="#3f3f46" stroke="#0b1118" stroke-width="2.6"/>
+  <path d="M98 106 L116 136 L128 136 L110 102 Z" fill="#52525b" stroke="#0b1118" stroke-width="2.6"/>
+  <!-- Spined tail -->
+  <path d="M44 96 Q18 82 22 60 Q36 74 48 84 Z" fill="#b45309" stroke="#0b1118" stroke-width="2.4"/>
+  <!-- Lean hunter body -->
+  <path d="M44 94 C54 72 98 70 116 88 L108 110 C84 114 54 112 44 94 Z" fill="#52525b" stroke="#0b1118" stroke-width="2.8"/>
+  <path d="M62 76 L72 60 L82 74 L92 60 L100 76 Z" fill="#f59e0b" stroke="#0b1118" stroke-width="2.2"/>
+  <!-- Snarling predator head -->
+  <polygon points="104,76 138,82 134,102 106,104" fill="#3f3f46" stroke="#0b1118" stroke-width="2.8"/>
+  <polygon points="108,82 126,85 114,92" fill="#ef4444"/>
+  <circle cx="122" cy="86" r="3" fill="#fef08a"/>
+  <!-- Razor claws -->
+  <path d="M120 128 L138 134 M118 134 L136 140" stroke="#e2e8f0" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

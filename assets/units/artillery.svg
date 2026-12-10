@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <ellipse cx="80" cy="142" rx="38" ry="9" fill="#05080d" fill-opacity="0.58"/>
+  <!-- Armored legs -->
+  <rect x="54" y="114" width="20" height="25" rx="4" fill="#292524" stroke="#0b1118" stroke-width="2.8"/>
+  <rect x="84" y="114" width="20" height="25" rx="4" fill="#44403c" stroke="#0b1118" stroke-width="2.8"/>
+  <!-- Dorsal mortar ammo pack -->
+  <rect x="38" y="54" width="26" height="48" rx="4" fill="#7c2d12" stroke="#0b1118" stroke-width="2.6"/>
+  <circle cx="48" cy="64" r="4" fill="#fb923c"/>
+  <circle cx="48" cy="76" r="4" fill="#fb923c"/>
+  <!-- Torso -->
+  <path d="M56 70 L102 70 L98 118 L58 118 Z" fill="#292524" stroke="#0b1118" stroke-width="3"/>
+  <rect x="64" y="78" width="30" height="14" rx="3" fill="#ea580c" stroke="#0b1118" stroke-width="2"/>
+  <!-- Blast helmet -->
+  <circle cx="78" cy="48" r="22" fill="#44403c" stroke="#0b1118" stroke-width="3"/>
+  <path d="M58 40 C62 22 96 22 98 40 Z" fill="#ea580c" stroke="#0b1118" stroke-width="2.4"/>
+  <rect x="72" y="44" width="24" height="10" rx="3" fill="#0b1118"/>
+  <rect x="76" y="47" width="16" height="4" rx="1" fill="#fb923c"/>
+  <!-- Oversized shoulder/hip siege launcher -->
+  <path d="M72 82 L134 62 L140 80 L78 100 Z" fill="#57534e" stroke="#0b1118" stroke-width="2.8"/>
+  <circle cx="137" cy="71" r="9" fill="#1c1917" stroke="#fb923c" stroke-width="2.2"/>
+  <circle cx="137" cy="71" r="4" fill="#fbbf24"/>
+</svg>

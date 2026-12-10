@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <ellipse cx="80" cy="142" rx="34" ry="8" fill="#05080d" fill-opacity="0.58"/>
+  <!-- Hostile Reunion-inspired raider boots -->
+  <path d="M62 116 L54 138 L66 138 L72 116 Z" fill="#18181b" stroke="#0b1118" stroke-width="2.5"/>
+  <path d="M84 116 L94 138 L106 138 L94 116 Z" fill="#27272a" stroke="#0b1118" stroke-width="2.5"/>
+  <!-- Tattered dark cloak + armored chest -->
+  <path d="M56 70 L98 70 L102 118 L52 118 Z" fill="#27272a" stroke="#0b1118" stroke-width="2.8"/>
+  <path d="M62 76 L94 76 L88 106 L66 106 Z" fill="#7f1d1d" stroke="#0b1118" stroke-width="2"/>
+  <!-- Hood & Red Respirator Mask -->
+  <path d="M54 64 C52 28 104 26 104 64 Z" fill="#18181b" stroke="#0b1118" stroke-width="2.8"/>
+  <rect x="68" y="42" width="28" height="16" rx="5" fill="#09090b" stroke="#ef4444" stroke-width="2"/>
+  <polygon points="74,47 84,50 74,53" fill="#ef4444"/>
+  <polygon points="94,47 86,50 94,53" fill="#ef4444"/>
+  <!-- Serrated Tactical Cleaver -->
+  <path d="M96 86 L138 72 L144 86 L98 98 Z" fill="#64748b" stroke="#0b1118" stroke-width="2.6"/>
+  <line x1="104" y1="88" x2="138" y2="78" stroke="#ef4444" stroke-width="2.4"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <ellipse cx="78" cy="142" rx="33" ry="8" fill="#05080d" fill-opacity="0.52"/>
+  <!-- Boots -->
+  <path d="M62 116 L58 138 L68 138 L72 116 Z" fill="#1e293b" stroke="#0b1118" stroke-width="2.4"/>
+  <path d="M84 116 L84 138 L94 138 L94 116 Z" fill="#334155" stroke="#0b1118" stroke-width="2.4"/>
+  <!-- Scholar / Resonance Mantle -->
+  <path d="M50 74 C60 66 96 66 104 74 L110 122 L46 122 Z" fill="#312e81" stroke="#0b1118" stroke-width="2.8"/>
+  <polygon points="62,74 78,108 94,74" fill="#1e1b4b" stroke="#a78bfa" stroke-width="1.8"/>
+  <!-- Floating halo & SD head -->
+  <ellipse cx="78" cy="22" rx="18" ry="5" fill="none" stroke="#a78bfa" stroke-width="2.4"/>
+  <circle cx="78" cy="50" r="20" fill="#e5d4c5" stroke="#0b1118" stroke-width="2.8"/>
+  <path d="M56 50 C54 26 98 22 100 50 L92 42 L78 46 L64 42 Z" fill="#4c1d95" stroke="#0b1118" stroke-width="2.4"/>
+  <circle cx="74" cy="52" r="3" fill="#7c3aed"/>
+  <circle cx="90" cy="52" r="3" fill="#7c3aed"/>
+  <!-- Resonance Emitter Staff in right hand -->
+  <line x1="118" y1="42" x2="114" y2="136" stroke="#cbd5e1" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="118" y1="42" x2="114" y2="136" stroke="#0b1118" stroke-width="1.5" stroke-linecap="round"/>
+  <polygon points="118,24 130,38 118,52 106,38" fill="#8b5cf6" stroke="#0b1118" stroke-width="2.4"/>
+  <circle cx="118" cy="38" r="5" fill="#ddd6fe"/>
+</svg>

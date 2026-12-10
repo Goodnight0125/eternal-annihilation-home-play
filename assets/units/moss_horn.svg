@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <ellipse cx="82" cy="142" rx="44" ry="11" fill="#05080d" fill-opacity="0.58"/>
+  <!-- Four stout hooves -->
+  <rect x="44" y="114" width="14" height="24" rx="4" fill="#3f6212" stroke="#0b1118" stroke-width="2.6"/>
+  <rect x="64" y="116" width="14" height="24" rx="4" fill="#4d7c0f" stroke="#0b1118" stroke-width="2.6"/>
+  <rect x="92" y="114" width="14" height="24" rx="4" fill="#3f6212" stroke="#0b1118" stroke-width="2.6"/>
+  <rect x="108" y="116" width="14" height="24" rx="4" fill="#4d7c0f" stroke="#0b1118" stroke-width="2.6"/>
+  <!-- Moss-covered herbivore carapace -->
+  <ellipse cx="78" cy="96" rx="44" ry="28" fill="#57534e" stroke="#0b1118" stroke-width="3"/>
+  <path d="M40 90 C44 62 110 62 118 88 C96 76 62 76 40 90 Z" fill="#65a30d" stroke="#0b1118" stroke-width="2.4"/>
+  <!-- Glowing crystal tufts on back -->
+  <polygon points="56,66 64,48 72,66" fill="#4ade80" stroke="#0b1118" stroke-width="2.2"/>
+  <polygon points="74,64 84,42 94,64" fill="#86efac" stroke="#0b1118" stroke-width="2.2"/>
+  <!-- Armored head & curved horns -->
+  <circle cx="116" cy="92" r="20" fill="#78716c" stroke="#0b1118" stroke-width="2.8"/>
+  <path d="M114 76 Q132 54 144 64 Q134 78 122 82 Z" fill="#fde68a" stroke="#0b1118" stroke-width="2.4"/>
+  <circle cx="122" cy="89" r="3.5" fill="#fef08a"/>
+</svg>

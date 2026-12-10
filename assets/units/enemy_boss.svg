@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <ellipse cx="80" cy="144" rx="48" ry="12" fill="#05080d" fill-opacity="0.68"/>
+  <!-- Heavy Siege Legs -->
+  <rect x="46" y="110" width="24" height="30" rx="5" fill="#18181b" stroke="#0b1118" stroke-width="3"/>
+  <rect x="90" y="110" width="24" height="30" rx="5" fill="#27272a" stroke="#0b1118" stroke-width="3"/>
+  <!-- Towering Dreadnought Shoulder Pauldrons & Horns -->
+  <polygon points="24,56 58,44 62,88 26,86" fill="#450a0a" stroke="#0b1118" stroke-width="3"/>
+  <polygon points="136,56 102,44 98,88 134,86" fill="#450a0a" stroke="#0b1118" stroke-width="3"/>
+  <polygon points="34,44 26,20 48,40" fill="#ef4444" stroke="#0b1118" stroke-width="2.4"/>
+  <polygon points="126,44 134,20 112,40" fill="#ef4444" stroke="#0b1118" stroke-width="2.4"/>
+  <!-- Dreadnought Core Armor -->
+  <path d="M46 58 L114 58 L108 118 L52 118 Z" fill="#18181b" stroke="#0b1118" stroke-width="3.2"/>
+  <polygon points="64,70 96,70 88,104 72,104" fill="#991b1b" stroke="#ef4444" stroke-width="2"/>
+  <circle cx="80" cy="84" r="9" fill="#0b1118" stroke="#f87171" stroke-width="2"/>
+  <circle cx="80" cy="84" r="4.5" fill="#ef4444"/>
+  <!-- Crowned War Helm -->
+  <path d="M58 56 C58 26 102 26 102 56 Z" fill="#27272a" stroke="#0b1118" stroke-width="3"/>
+  <rect x="64" y="40" width="32" height="10" rx="2" fill="#09090b"/>
+  <polygon points="68,45 78,43 78,47" fill="#fb7185"/>
+  <polygon points="92,45 82,43 82,47" fill="#fb7185"/>
+  <!-- Giant Siege Axe -->
+  <rect x="118" y="42" width="8" height="92" rx="2" fill="#52525b" stroke="#0b1118" stroke-width="2.4"/>
+  <polygon points="124,38 152,50 148,84 124,72" fill="#3f3f46" stroke="#ef4444" stroke-width="2.6"/>
+</svg>

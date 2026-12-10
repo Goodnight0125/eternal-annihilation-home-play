@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg-eco" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1514"/>
+      <stop offset="55%" stop-color="#122320"/>
+      <stop offset="100%" stop-color="#091110"/>
+    </linearGradient>
+    <radialGradient id="halo-eco" cx="0.5" cy="0.38" r="0.55">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0b1514" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hood-eco" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e3a34"/>
+      <stop offset="60%" stop-color="#132622"/>
+      <stop offset="100%" stop-color="#0c1715"/>
+    </linearGradient>
+    <linearGradient id="skin-eco" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ecddd0"/>
+      <stop offset="100%" stop-color="#cbb4a2"/>
+    </linearGradient>
+    <pattern id="scan-eco" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#34d399" fill-opacity="0.055"/>
+    </pattern>
+  </defs>
+
+  <rect width="256" height="256" fill="url(#bg-eco)"/>
+  <rect width="256" height="256" fill="url(#halo-eco)"/>
+
+  <!-- Botanical bio-ring & leaf telemetry -->
+  <g stroke="#34d399" stroke-opacity="0.22" fill="none" stroke-width="1.1">
+    <circle cx="128" cy="106" r="78"/>
+    <circle cx="128" cy="106" r="58" stroke-dasharray="4 5"/>
+    <path d="M38 118 Q58 84 74 114 Q52 126 38 118 Z" fill="#34d399" fill-opacity="0.08"/>
+    <path d="M218 96 Q196 66 184 96 Q204 106 218 96 Z" fill="#34d399" fill-opacity="0.08"/>
+  </g>
+
+  <!-- Floating specimen orb drone -->
+  <g transform="translate(184, 62)">
+    <circle cx="18" cy="18" r="16" fill="#0f2420" stroke="#34d399" stroke-width="1.8"/>
+    <circle cx="18" cy="18" r="9" fill="#10b981" fill-opacity="0.35"/>
+    <path d="M18 23 Q18 14 23 11 M18 23 Q15 16 12 14" stroke="#a7f3d0" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+    <line x1="2" y1="18" x2="34" y2="18" stroke="#34d399" stroke-opacity="0.4" stroke-dasharray="2 2"/>
+  </g>
+
+  <!-- Cloak & field ranger mantle -->
+  <path d="M34 256 L52 178 C62 154 88 142 128 142 C168 142 194 154 204 178 L222 256 Z" fill="url(#hood-eco)" stroke="#2dd4bf" stroke-opacity="0.35" stroke-width="1.5"/>
+  <!-- Draped hood shoulders -->
+  <path d="M62 172 Q96 196 128 192 Q160 196 194 172 L182 216 Q128 228 74 216 Z" fill="#152b27" stroke="#34d399" stroke-opacity="0.4" stroke-width="1.2"/>
+  <!-- Inner tactical turtleneck + glowing bio-vials -->
+  <path d="M104 140 L152 140 L146 256 L110 256 Z" fill="#0f171a"/>
+  <rect x="86" y="182" width="8" height="22" rx="3" fill="#064e3b" stroke="#34d399" stroke-width="1.2"/>
+  <rect x="88" y="189" width="4" height="12" rx="1" fill="#6ee7b7"/>
+  <rect x="162" y="182" width="8" height="22" rx="3" fill="#064e3b" stroke="#34d399" stroke-width="1.2"/>
+  <rect x="164" y="189" width="4" height="12" rx="1" fill="#6ee7b7"/>
+  <circle cx="128" cy="176" r="6" fill="#0d2922" stroke="#34d399" stroke-width="1.6"/>
+  <circle cx="128" cy="176" r="2.5" fill="#a7f3d0"/>
+
+  <!-- Outer hood frame around head -->
+  <path d="M84 128 C78 68 98 34 128 34 C158 34 178 68 172 128 L160 144 L96 144 Z" fill="#162e29" stroke="#2dd4bf" stroke-opacity="0.45" stroke-width="1.5"/>
+
+  <!-- Neck & gentle oval face -->
+  <path d="M116 120 L116 144 Q128 152 140 144 L140 120 Z" fill="#bda390"/>
+  <path d="M102 84 C102 60 154 60 154 84 L152 112 C150 126 140 136 128 138 C116 136 106 126 104 112 Z" fill="url(#skin-eco)"/>
+
+  <!-- Dark sage-emerald hair & glowing botanical hairpin -->
+  <path d="M98 86 C98 54 158 54 158 86 L152 114 L148 92 L140 72 L116 72 L108 92 L104 114 Z" fill="#1c3b35"/>
+  <path d="M104 72 L118 94 L124 72 L134 92 L144 70 L154 86 C146 56 110 56 104 72 Z" fill="#274e46"/>
+  <!-- Eyes -->
+  <ellipse cx="115" cy="98" rx="5.5" ry="4" fill="#0f2924"/>
+  <ellipse cx="141" cy="98" rx="5.5" ry="4" fill="#0f2924"/>
+  <circle cx="115" cy="98" r="2.6" fill="#34d399"/>
+  <circle cx="141" cy="98" r="2.6" fill="#34d399"/>
+  <circle cx="116.5" cy="96.8" r="1" fill="#ffffff"/>
+  <circle cx="142.5" cy="96.8" r="1" fill="#ffffff"/>
+  <!-- Eyebrows & mouth -->
+  <path d="M108 90 Q115 88 121 90 M135 90 Q141 88 148 90" stroke="#18302b" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+  <path d="M123 121 Q128 124 133 121" stroke="#8c6d5c" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+
+  <!-- Botanical ear-sensor & leaf crest -->
+  <circle cx="101" cy="99" r="5" fill="#0f172a" stroke="#34d399" stroke-width="1.5"/>
+  <path d="M148 64 Q158 52 164 60 Q158 68 148 64 Z" fill="#34d399"/>
+
+  <!-- Foreground bio-scanner tablet -->
+  <g transform="translate(20, 182)">
+    <rect x="0" y="0" width="44" height="54" rx="4" fill="#0a1f1b" fill-opacity="0.85" stroke="#34d399" stroke-width="1.2"/>
+    <path d="M8 38 L16 26 L24 32 L36 14" stroke="#6ee7b7" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <circle cx="36" cy="14" r="3" fill="#34d399"/>
+  </g>
+
+  <rect width="256" height="256" fill="url(#scan-eco)"/>
+  <path d="M10 26 V10 H26 M230 10 H246 V26 M10 230 V246 H26 M230 246 H246 V230" stroke="#34d399" stroke-width="2" fill="none" stroke-opacity="0.8"/>
+</svg>

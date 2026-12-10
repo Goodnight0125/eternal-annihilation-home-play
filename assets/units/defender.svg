@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <ellipse cx="82" cy="142" rx="40" ry="10" fill="#05080d" fill-opacity="0.6"/>
+  <!-- Greaves -->
+  <rect x="54" y="114" width="20" height="26" rx="4" fill="#1e293b" stroke="#0b1118" stroke-width="2.8"/>
+  <rect x="82" y="114" width="22" height="26" rx="4" fill="#334155" stroke="#0b1118" stroke-width="2.8"/>
+  <!-- Heavy Bastion Shoulder & Torso -->
+  <path d="M48 70 L98 70 L94 118 L52 118 Z" fill="#1e293b" stroke="#0b1118" stroke-width="3"/>
+  <polygon points="40,66 64,62 66,86 42,88" fill="#3b82f6" stroke="#0b1118" stroke-width="2.6"/>
+  <!-- Bastion Helm -->
+  <path d="M52 54 C52 24 98 24 98 54 L94 70 L56 70 Z" fill="#334155" stroke="#0b1118" stroke-width="3"/>
+  <path d="M62 24 H88 L92 38 H58 Z" fill="#60a5fa" stroke="#0b1118" stroke-width="2.2"/>
+  <rect x="68" y="45" width="28" height="11" rx="4" fill="#0b1118"/>
+  <rect x="72" y="48" width="20" height="5" rx="2" fill="#38bdf8"/>
+  <!-- Giant Arknights Riot Tower Shield on right (+X) -->
+  <polygon points="94,46 132,54 134,126 112,138 92,126" fill="#1e293b" stroke="#0b1118" stroke-width="3"/>
+  <polygon points="100,56 124,62 126,118 112,128 98,118" fill="#334155" stroke="#38bdf8" stroke-width="2"/>
+  <rect x="108" y="70" width="8" height="34" rx="2" fill="#38bdf8"/>
+  <polygon points="102,82 122,82 122,90 102,90" fill="#e0f2fe"/>
+</svg>

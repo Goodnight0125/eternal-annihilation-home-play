@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <ellipse cx="80" cy="142" rx="35" ry="8" fill="#05080d" fill-opacity="0.55"/>
+  <!-- Dynamic dash boots -->
+  <path d="M58 114 L48 138 L60 138 L70 116 Z" fill="#18181b" stroke="#0b1118" stroke-width="2.5"/>
+  <path d="M84 114 L98 138 L110 137 L96 114 Z" fill="#3f3f46" stroke="#0b1118" stroke-width="2.5"/>
+  <!-- Crimson vanguard scarf trailing left -->
+  <path d="M62 72 L24 84 L32 98 L68 88 Z" fill="#e11d48" stroke="#0b1118" stroke-width="2.4"/>
+  <!-- Agile combat jacket -->
+  <path d="M58 70 L98 70 L94 116 L60 116 Z" fill="#18181b" stroke="#0b1118" stroke-width="2.8"/>
+  <path d="M62 74 L94 74 L84 106 Z" fill="#be123c"/>
+  <!-- SD Head + Crimson Visor -->
+  <circle cx="78" cy="48" r="21" fill="#e5d4c5" stroke="#0b1118" stroke-width="2.8"/>
+  <path d="M54 46 C54 22 98 20 102 46 L94 40 L76 46 L62 40 Z" fill="#27272a" stroke="#0b1118" stroke-width="2.6"/>
+  <path d="M74 44 L102 41 L99 54 L76 54 Z" fill="#0f172a" stroke="#0b1118" stroke-width="2"/>
+  <polygon points="78,46 98,44 96,51 80,51" fill="#fb7185"/>
+  <!-- High-Frequency Katana / Blade Held Forward -->
+  <path d="M90 88 L142 64 L146 72 L94 96 Z" fill="#e2e8f0" stroke="#0b1118" stroke-width="2.4"/>
+  <line x1="96" y1="90" x2="140" y2="69" stroke="#fb7185" stroke-width="2.5"/>
+  <rect x="86" y="84" width="10" height="14" rx="2" fill="#f43f5e" stroke="#0b1118" stroke-width="2"/>
+</svg>
